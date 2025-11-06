@@ -1,18 +1,61 @@
-# Getting Started with Create React App
+# FreshMart - Grocery Store App
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A modern React-based grocery store application with responsive design and smooth animations.
+
+## Features
+- Responsive Navbar with hover animations
+- Hero section
+- Featured Products section (skeleton layout)
+- Categories section (skeleton layout)
+- Footer with contact info and social links
+- Lucide React icons integration
+
+## Tech Stack
+- React 18
+- Lucide React (for icons)
+- CSS-in-JS styling
+
+## Quick Start
+
+### Prerequisites
+- Node.js (v14 or higher)
+- npm or yarn
+
+### Installation
+1. Extract the project folder
+2. Navigate to the project directory:
+   ```bash
+   cd grocery-store-app
+   ```
+3. Install dependencies:
+   ```bash
+   npm install
+   ```
+4. Start the development server:
+   ```bash
+   npm start
+   ```
+5. Open [http://localhost:3000](http://localhost:3000) in your browser
+
+## Project Structure
+```
+src/
+├── components/
+│   ├── Navbar.jsx
+│   ├── Hero.jsx
+│   └── Footer.jsx
+├── App.jsx
+└── index.jsx
+```
+
+## Available Scripts
 
 ## Available Scripts
 
 In the project directory, you can run:
 
 ### `npm start`
-
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
-
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+Runs the app in development mode at [http://localhost:3000](http://localhost:3000)
 
 ### `npm test`
 
